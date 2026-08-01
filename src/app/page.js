@@ -90,7 +90,7 @@ export default function Home() {
 
         const password = window.prompt("RESTRICTED: Enter Archive Admin Key.");
         
-        if (password === "Peacarrotcorn05*") {
+        if (password === "s0L-uNdeterm1ed#") {
           setIsAdminUnlocked(true);
         } else if (password !== null) {
           alert("Access Denied. Archival tools remain locked.");
