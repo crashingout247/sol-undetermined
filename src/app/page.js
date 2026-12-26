@@ -347,6 +347,9 @@ export default function Home() {
                 {item.label} ↗
               </a>
             ))}
+            <span style={{ fontSize: '0.68rem', fontFamily: FONTS.narrow, letterSpacing: '1.5px', color: 'rgba(245, 213, 118, 0.45)', marginTop: '10px' }}>
+              © 2026 Sol Undetermined
+            </span>
           </div>
         </nav>
 
